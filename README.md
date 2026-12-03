@@ -1,4 +1,4 @@
-# Instagram Reach Analytics & AI Optimization Platform 🚀
+# Instagram Reach Analytics & AI Optimization Platform 
 
 A full-stack Machine Learning & AI-powered web application that predicts Instagram post reach, evaluates engagement drivers, and calculates optimal posting times using trained predictive models and algorithmic insights.
 
@@ -9,21 +9,21 @@ A full-stack Machine Learning & AI-powered web application that predicts Instagr
 
 ---
 
-## ✨ Features
+## Features
 
-- **🤖 Machine Learning Reach Predictor**: Trained `RandomForestRegressor` model predicting post reach based on followers, content type, hashtags, caption length, and expected engagement signals (likes, comments, shares, saves).
-- **⏰ AI Best Time to Post Engine**: Hourly and weekly engagement heatmap analysis recommending peak posting windows tailored to post types (Reels, Carousels, Posts).
-- **🔒 JWT Authentication**: Secure login & user registration system powered by Flask & PyJWT with hashed passwords (`werkzeug.security`).
-- **📊 Interactive Visualizations**:
+- **Machine Learning Reach Predictor**: Trained `RandomForestRegressor` model predicting post reach based on followers, content type, hashtags, caption length, and expected engagement signals (likes, comments, shares, saves).
+- **AI Best Time to Post Engine**: Hourly and weekly engagement heatmap analysis recommending peak posting windows tailored to post types (Reels, Carousels, Posts).
+- **JWT Authentication**: Secure login & user registration system powered by Flask & PyJWT with hashed passwords (`werkzeug.security`).
+- **Interactive Visualizations**:
   - Reach Source Distribution Chart (Explore, Organic, Hashtags, Shares).
   - Algorithmic Driver Weights Chart (Shares/Saves vs Likes impact).
   - Hourly Engagement Heatmap.
-- **💡 Smart Optimization Advice**: Real-time AI recommendations for caption length, hashtag count, and virality triggers.
-- **🎨 Glassmorphic Dark UI**: Premium modern dark-mode aesthetic with custom sliders, responsive grids, and micro-animations.
+- **Smart Optimization Advice**: Real-time AI recommendations for caption length, hashtag count, and virality triggers.
+- **Glassmorphic Dark UI**: Premium modern dark-mode aesthetic with custom sliders, responsive grids, and micro-animations.
 
 ---
 
-## 🛠️ Project Structure
+## Project Structure
 
 ```
 instagram-reach-analytics/
@@ -45,7 +45,7 @@ instagram-reach-analytics/
 
 ---
 
-## ⚡ Quick Start & Running Locally
+## Quick Start & Running Locally
 
 ### 1. Backend Setup
 
@@ -65,7 +65,7 @@ Simply open [`frontend/index.html`](file:///C:/Users/Acharya/.gemini/antigravity
 
 ---
 
-## 📡 REST API Reference
+## REST API Reference
 
 | Endpoint | Method | Description |
 | :--- | :--- | :--- |
@@ -78,7 +78,7 @@ Simply open [`frontend/index.html`](file:///C:/Users/Acharya/.gemini/antigravity
 
 ---
 
-## 🧠 Machine Learning Details
+## Machine Learning Details
 
 - **Model Type**: Random Forest Regressor ($120$ trees, max depth $14$).
 - **Features Used**: `followers`, `post_type`, `hashtags_count`, `caption_length`, `likes`, `comments`, `shares`, `saves`, `posting_day`, `posting_hour`.
